@@ -8,6 +8,6 @@
 
 [Nginx Config parse](https://github.com/nginxinc/crossplane/blob/master/crossplane/analyzer.py)
 
-[NodeJS http_parse](https://github.com/nodejs/http-parser/blob/main/http_parser.h#L396)
+[NodeJS http_parse](https://github.com/nodejs/http-parser/blob/main/http_parser.h)
 
 
