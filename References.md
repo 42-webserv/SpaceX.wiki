@@ -11,3 +11,6 @@
 [NodeJS http_parse](https://github.com/nodejs/http-parser/blob/main/http_parser.h)
 
 
+[KQUEUE 메뉴얼](https://hyeonski.tistory.com/10)
+
+[KQUEUE Example](https://hyeonski.tistory.com/9)
