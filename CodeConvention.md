@@ -1,9 +1,11 @@
+기본적으로 스네이크 케이스
 SnakeCase
+
 
 약어는 대문자로 표기
 acronym = Uppercase
 
-ex)` getNextCRLF` (O) `getNextCrlf` (X)
+ex)` get_next_CRLF` (O) `get_next_crlf` (X)
 
 클래스 이름의 첫번째는 대문자
 
@@ -26,7 +28,8 @@ main(void){}
 static 함수들은 이름없는 namespace로 관리
 ```
 namespace {
- void getNextCRLF(char * str){
+ void 
+ get_next_CRLF(char * str){
   ...
  }
 }
