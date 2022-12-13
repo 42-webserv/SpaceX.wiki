@@ -1,4 +1,4 @@
-## RULE
+# Rule
 ```
 server {
     listen               [ IP: ]PORT [ default_server ];
@@ -20,7 +20,7 @@ server {
 }
 ```
 ---
-## EXAMPLE
+# Example
 ```
 server {
     listen               127.0.0.1:8080 default_server;
@@ -68,7 +68,8 @@ server {
 ---
 
 <br> 
-## Subject Requirement
+
+# Subject Requirement
 
 * Choose the port and host of each ’server’
 
