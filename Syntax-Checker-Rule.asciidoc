@@ -13,7 +13,6 @@
                    / DIGIT / ALPHA
                    ; any VCHAR, except delimiters
 
-<br>
 
 ---
 
@@ -37,7 +36,6 @@
 
   message-body   = *OCTET
 
-<br>
 
 ---
 
