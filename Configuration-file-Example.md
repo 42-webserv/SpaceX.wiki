@@ -148,42 +148,42 @@ Make the route able to accept uploaded files and configure where they should
 be saved.
 
 ```
-+ location /upload {
+  location /upload {
 	cgi_pass      CGI_FILE_NAME;
 	saved_path    SHOULD_BE_SAVED;
 	cgi_path_info CGI_LOCATED_PATH;
-}
+  }
 ```
 
 <br>
 
-∗ Because you won’t call the CGI directly, use the full path as PATH_INFO.
+* Because you won’t call the CGI directly, use the full path as PATH_INFO.
 
 `cgi_path_info  FULL_PATH_CGI(can be relative path);`
 
 <br>
 
-∗ Just remember that, for chunked request, your server needs to unchunked
+* Just remember that, for chunked request, your server needs to unchunked
 it and the CGI will expect EOF as end of the body.
 
 ` chunked로 받고, cgi에게 줄때 EOF 마무리 하기 `
 
 <br>
 
-∗ Same things for the output of the CGI. If no content_length is returned
+* Same things for the output of the CGI. If no content_length is returned
 from the CGI, EOF will mark the end of the returned data.
 
 ` Vice Versa `
 
 <br>
 
-∗ Your program should call the CGI with the file requested as first argument.
+* Your program should call the CGI with the file requested as first argument.
 
 ` ?? `
 
 <br>
 
-∗ The CGI should be run in the correct directory for relative path file access.
+* The CGI should be run in the correct directory for relative path file access.
 
 ` ?? `
 
