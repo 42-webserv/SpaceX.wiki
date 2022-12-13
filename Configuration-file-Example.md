@@ -62,3 +62,131 @@ server {
 }
 
 ```
+
+<br>
+
+---
+
+<br> 
+## Subject Requirement
+
+* Choose the port and host of each ’server’
+
+`listen [ IP: ]PORT;`
+
+<br>
+
+* Setup the server_names or not.
+
+`server_name NAME;`
+
+<br>
+
+* The first server for a host:port will be the default for this host:port
+
+`listen [ IP: ]PORT [ default_server ];`
+
+<br>
+
+* Setup default error pages.
+
+`error_page /custom_40X.html;`
+
+<br>
+
+* Limit client body size.
+
+`client_max_body_size DIGIT( K | M );`
+
+<br>
+
+---
+
+* Setup routes with one or multiple of the following rules/configuration
+
+```
+location URI_RULE {
+}
+```
+<br>
+
+* Define a list of accepted HTTP methods for the route.
+
+` accepted_methods ( GET | POST | PUT | DELETE | ... );`
+
+<br>
+
+* Define a HTTP redirection
+
+` redirect URI; `
+
+<br>
+
+* Define a directory or a file from where the file should be searched
+
+` root DIR; `
+
+<br>
+
+* Turn on or off directory listing.
+
+`autoindex ( on | off );`
+
+<br>
+
+* Set a default file to answer if the request is a directory.
+
+` index FILE;`
+
+<br>
+
+---
+
+* Execute CGI based on certain file extension (for example .php).
+Make the route able to accept uploaded files and configure where they should
+be saved.
+
+```
++ location /upload {
+	cgi_pass      CGI_FILE_NAME;
+	saved_path    SHOULD_BE_SAVED;
+	cgi_path_info CGI_LOCATED_PATH;
+}
+```
+
+<br>
+
+∗ Because you won’t call the CGI directly, use the full path as PATH_INFO.
+
+`cgi_path_info  FULL_PATH_CGI(can be relative path);`
+
+<br>
+
+∗ Just remember that, for chunked request, your server needs to unchunked
+it and the CGI will expect EOF as end of the body.
+
+` chunked로 받고, cgi에게 줄때 EOF 마무리 하기 `
+
+<br>
+
+∗ Same things for the output of the CGI. If no content_length is returned
+from the CGI, EOF will mark the end of the returned data.
+
+` Vice Versa `
+
+<br>
+
+∗ Your program should call the CGI with the file requested as first argument.
+
+` ?? `
+
+<br>
+
+∗ The CGI should be run in the correct directory for relative path file access.
+
+` ?? `
+
+<br>
+
+
+
