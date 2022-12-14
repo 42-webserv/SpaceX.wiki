@@ -3,7 +3,7 @@
 server {
     listen               [ IP: ]PORT [ default_server ];
     server_name          NAME;
-    1*[ error_page       1*DIGIT   PATH/FILE_NAME.html; ]
+    1*[ error_page       [*DIGIT]   PATH/FILE_NAME.html; ]
     client_max_body_size DIGIT( K | M );
     
     location /URI {
@@ -92,9 +92,9 @@ server {
 
 * Setup default error pages.
 
-`error_page /custom_40X.html;`
+`error_page /custom_40X.html; <- any other case`
 
-`1*[ error_page       1*DIGIT   PATH/FILE_NAME.html; ]`
+`1*[ error_page       [1*DIGIT]   PATH/FILE_NAME.html; ] <- specific case`
 
 <br>
 
