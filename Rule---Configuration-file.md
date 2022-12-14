@@ -94,6 +94,8 @@ server {
 
 `error_page /custom_40X.html;`
 
+`1*[ error_page       1*DIGIT   PATH/FILE_NAME.html; ]`
+
 <br>
 
 * Limit client body size.
