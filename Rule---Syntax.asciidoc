@@ -14,12 +14,10 @@
                    / "+" / "-" / "." / "^" / "_" / "`" / "|" / "~"
                    / DIGIT / ALPHA
                    ; any VCHAR, except delimiters
-  OWS            = *( SP / HTAB )
-                 ; optional whitespace
-  RWS            = 1*( SP / HTAB )
-                 ; required whitespace
-  BWS            = OWS
-                 ; "bad" whitespace
+
+  OWS            = *( SP / HTAB ); optional whitespace
+  RWS            = 1*( SP / HTAB ); required whitespace
+  BWS            = OWS; "bad" whitespace
   CR             =  %x0D; carriage return
   LF             =  %x0A; linefeed
   CRLF           =  CR LF; Internet standard newline
