@@ -2,7 +2,7 @@
 
 ## Basic
 
-  field-line     = field-name ":" OWS field - value OWS
+  field-line     = field-name ":" OWS field-value OWS
   field-name     = token
   field-value    = *field-content
   field-content  = field-vchar
