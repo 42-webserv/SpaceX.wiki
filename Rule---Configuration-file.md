@@ -1,10 +1,10 @@
 # Rule
 ```
 server {
-    listen               [ IP: ]PORT [ default_server ];
-    server_name          NAME;
-    *[ error_page       [*DIGIT]   PATH/FILE_NAME.html; ]
-    client_max_body_size DIGIT( K | M );
+    listen                   [ IP: ]PORT [ default_server ];
+    server_name              NAME;
+    *[ error_page            [*DIGIT]   PATH/FILE_NAME.html; ]
+    *1[ client_max_body_size DIGIT[ K | M ]; ]
     
     location /URI {
         accepted_methods ( GET | HEAD | POST | PUT | DELETE );
