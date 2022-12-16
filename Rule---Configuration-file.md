@@ -3,6 +3,7 @@
 server {
     listen                   [ IP: ]PORT [ default_server ];
     server_name              NAME;
+    root                     PATH;
     *[ error_page            [ (*DIGIT)(SP) ]   PATH/FILE_NAME.html; ]
     *1[ client_max_body_size DIGIT[ K | M ]; ]
     
@@ -25,6 +26,7 @@ server {
 server {
     listen               127.0.0.1:8080 default_server;
     server_name          spaceX;
+    root                 PATH;
     error_page           ./www/error.html;
     error_page           404 403 ./www/error40X.html;
     error_page           504 503 507 520 ./www/error50X.html;
