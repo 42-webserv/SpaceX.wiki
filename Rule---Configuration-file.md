@@ -25,6 +25,7 @@ server {
 server {
     listen               127.0.0.1:8080 default_server;
     server_name          spaceX;
+    error_page           ./www/error.html;
     error_page           404 403 ./www/error40X.html;
     error_page           504 503 ./www/error50X.html;
     client_max_body_size 200M;
