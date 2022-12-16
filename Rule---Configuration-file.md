@@ -9,13 +9,13 @@ server {
     
     location /URI {
         accepted_methods ( GET | HEAD | POST | PUT | DELETE );
-        [ redirect         URI; ]
-        [ root             PATH; ]
-        [ index            FILE_NAME.html; ] 
-        [ autoindex        ( on | off ); ]
-        [ cgi_pass         CGI_FILE_NAME; ]
-        [ saved_path        PATH; ]
-        [ cgi_path_info    ( FULL_PATH_CGI | RELATIVE_PATH_CGI ); ]    
+        *1[ redirect         URI; ]
+        *1[ root             PATH; ]
+        *1[ index            FILE_NAME.html; ] 
+        *1[ autoindex        ( on | off ); ]
+        *1[ cgi_pass         CGI_FILE_NAME; ]
+        *1[ saved_path        PATH; ]
+        *1[ cgi_path_info    ( FULL_PATH_CGI | RELATIVE_PATH_CGI ); ]    
 
     }
 }
