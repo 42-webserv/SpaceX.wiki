@@ -27,7 +27,7 @@ server {
     server_name          spaceX;
     error_page           ./www/error.html;
     error_page           404 403 ./www/error40X.html;
-    error_page           504 503 ./www/error50X.html;
+    error_page           504 503 507 520 ./www/error50X.html;
     client_max_body_size 200M;
     
     location / {
