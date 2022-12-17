@@ -1,5 +1,7 @@
 # Rule
 ```
+
+// It is not a requirement that the line ends in a semicolon(;). - optional
 server {
     listen                   [ IP: ]PORT [ default_server ];
     root                     PATH;
