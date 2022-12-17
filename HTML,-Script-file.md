@@ -14,6 +14,29 @@
   </body>
 </html>
 ```
+```
+<html>
+  <body>
+    <h1>Current Directory List</h1>
+    <ul>
+      <?php
+      // Open the current directory
+      $dir = opendir('.');
+      // Loop through the files in the directory
+      while (($file = readdir($dir)) !== false) {
+        if ($file != "." && $file != "..") {
+          // Print the file name as a list item
+          echo "<li>$file</li>";
+        }
+      }
+      // Close the directory
+      closedir($dir);
+      ?>
+    </ul>
+  </body>
+</html>
+
+```
 
 ---
 
