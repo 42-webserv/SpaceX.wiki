@@ -4,7 +4,7 @@
 // It is not a requirement that the line ends in a semicolon(;). - optional
 server {
     listen                   [ IP: ]PORT [ default_server ];
-    root                     PATH;
+    *1[ root                 PATH; ]
     *1[ server_name          NAME; ]
     *1[ client_max_body_size DIGIT[ K | M ]; ]
     * [ error_page           [ (*DIGIT)(SP) ]   PATH/FILE_NAME.html; ]
