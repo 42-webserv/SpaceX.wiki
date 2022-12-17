@@ -44,6 +44,7 @@
 
 ## File Upload Example
 * File Upload.html
+* 1 
 ```
 <html>
   <body>
@@ -52,6 +53,17 @@
       <input type="file" id="file" name="file">
       <br>
       <input type="submit" value="Upload">
+    </form>
+  </body>
+</html>
+```
+* 2
+```
+<html>
+  <body>
+    <form enctype = "multipart/form-data" action = "python_script.py" method = "post">
+      <p>Upload File: <input type = "file" name = "filename" /></p>
+      <p><input type = "submit" value = "Upload" /></p>
     </form>
   </body>
 </html>
