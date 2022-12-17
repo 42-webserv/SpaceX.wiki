@@ -1,1 +1,0 @@
-[image](https://github.com/42-webserv/SpaceX/wiki/Blueprint)
