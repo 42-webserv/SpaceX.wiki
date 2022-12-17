@@ -19,5 +19,22 @@
 
 ## File Upload Example
 ```
+<html>
+  <body>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+      <label for="file">Select a file:</label>
+      <input type="file" id="file" name="file">
+      <br>
+      <input type="submit" value="Upload">
+    </form>
+  </body>
+</html>
+```
+
+---
+
+## 
+
+```
 
 ```
