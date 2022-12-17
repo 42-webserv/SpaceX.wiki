@@ -2,10 +2,10 @@
 ```
 server {
     listen                   [ IP: ]PORT [ default_server ];
-    server_name              NAME;
     root                     PATH;
-    *[ error_page            [ (*DIGIT)(SP) ]   PATH/FILE_NAME.html; ]
+    *1[ server_name          NAME; ]
     *1[ client_max_body_size DIGIT[ K | M ]; ]
+    * [ error_page           [ (*DIGIT)(SP) ]   PATH/FILE_NAME.html; ]
     
     location /URI {
         accepted_methods ( GET | HEAD | POST | PUT | DELETE );
