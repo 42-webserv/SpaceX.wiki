@@ -52,6 +52,7 @@
 
   message-body   = *OCTET
 
+  Transfer-Encoding = #transfer-coding; gzip, chunked
 
 ---
 
