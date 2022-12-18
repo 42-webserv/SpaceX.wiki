@@ -52,6 +52,10 @@
 
   request-line   = method SP request-target SP HTTP-version
   method         = token
+  request-target = origin-form       ; ( only this form we supported )
+                 / absolute-form
+                 / authority-form
+                 / asterisk-form
   HTTP-version   = HTTP-name "/" DIGIT "." DIGIT
   HTTP-name      = %s"HTTP"
 
