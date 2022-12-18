@@ -16,6 +16,7 @@
                    ; any VCHAR, except delimiters
 
   path-absolute  = "/" [ segment-nz *( "/" segment ) ] ; begins with "/" but not "//"
+  segment        = *pchar
   segment-nz     = 1*pchar
   pchar          = unreserved / pct-encoded / sub-delims / ":" / "@"
   unreserved     = ALPHA / DIGIT / "-" / "." / "_" / "~"
@@ -56,6 +57,8 @@
                  / absolute-form
                  / authority-form
                  / asterisk-form
+  origin-form    = absolute-path [ "?" query ]
+  absolute-path  = 1*( "/" segment )
   HTTP-version   = HTTP-name "/" DIGIT "." DIGIT
   HTTP-name      = %s"HTTP"
 
