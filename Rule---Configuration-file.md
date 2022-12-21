@@ -28,15 +28,15 @@ server {
 server {
     listen               127.0.0.1:8080 default_server;
     server_name          spaceX;
-    root                 PATH;
-    error_page           ./www/error.html;
-    error_page           404 403 ./www/error40X.html;
-    error_page           504 503 507 520 ./www/error50X.html;
+    root                 /usr/goinfre/spacex;
+    error_page           /www/error.html;
+    error_page           404 403 /www/error40X.html;
+    error_page           504 503 507 520 /www/error50X.html;
     client_max_body_size 200M;
     
     location / {
         accepted_methods GET HEAD;
-        root             ./www/;
+        root             /www/;
         index            index.html;
         autoindex        on;
     }
@@ -44,7 +44,7 @@ server {
     location /upload {
         accepted_methods POST PUT;
         autoindex        on
-        saved_path       ./www/upload/; 
+        saved_path       /www/upload/; 
     }
 
     location /github {
@@ -57,13 +57,13 @@ server {
 server {
     listen               127.0.0.1:8080;
     server_name          spaceX_another_server;
-    error_page           ./www/error.html;
+    error_page           /www/error.html;
     client_max_body_size 200M;
     
     location /test/cgi_folder/some_pos {
         accepted_methods PUT POST;
         cgi_pass         some.py;
-        cgi_path_info    ./www/cgi/;
+        cgi_path_info    /www/cgi/;
     }
 }
 
