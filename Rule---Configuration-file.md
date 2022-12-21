@@ -12,7 +12,7 @@ server {
     location /URI {
         accepted_methods ( GET | HEAD | POST | PUT | DELETE | ALL );
         *1[ redirect         URI; ]
-        *1[ root             PATH; ]
+        *1[ root             ABSOLUTE_PATH; ]
         *1[ index            FILE_NAME.html; ] 
         *1[ autoindex        ( on | off ); ]
         *1[ cgi_pass         CGI_FILE_NAME; ]
