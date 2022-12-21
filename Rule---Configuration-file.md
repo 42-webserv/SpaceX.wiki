@@ -7,7 +7,7 @@ server {
     *1[ root                 PATH; ]
     *1[ server_name          NAME; ]
     *1[ client_max_body_size DIGIT[ K | M ]; ]
-    * [ error_page           [ (*DIGIT)(SP) ]   PATH/FILE_NAME.html; ]
+    * [ error_page           [ (*DIGIT)(SP) ]   ABSOLUTE_PATH/FILE_NAME.html; ]
     
     location /URI {
         accepted_methods ( GET | HEAD | POST | PUT | DELETE | ALL );
