@@ -1,3 +1,5 @@
+[Nginx location directive](https://www.digitalocean.com/community/tutorials/nginx-location-directive)
+
 # Rule
 ```
 
