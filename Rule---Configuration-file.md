@@ -5,21 +5,21 @@
 
 // It is not a requirement that the line ends in a semicolon(;). - optional
 server {
-    listen                   [ IP: ]PORT [ default_server ];
-    *1[ root                 PATH; ]
-    *1[ server_name          NAME; ]
-    * [ error_page           [ (*DIGIT)(SP) ]   ABSOLUTE_PATH/FILE_NAME.html; ]
+    listen                        [ IP: ]PORT [ default_server ];
+    *1[ root                      PATH; ]
+    *1[ server_name               NAME; ]
+    * [ error_page                [ (*DIGIT)(SP) ]   ABSOLUTE_PATH/FILE_NAME.html; ]
     
     location /URI {
-        accepted_methods ( GET | HEAD | POST | PUT | DELETE | ALL );
-        *1[ redirect         URI; ]
-        *1[ root             ABSOLUTE_PATH; ]
-        *1[ index            FILE_NAME.html; ] 
-        *1[ autoindex        ( on | off ); ]
-        *1[ cgi_pass         CGI_FILE_NAME; ]
-        *1[ saved_path        PATH; ]
-        *1[ cgi_path_info    ( FULL_PATH_CGI); ]    
-        *1[ client_max_body_size DIGIT[ K | M ]; ]
+        accepted_methods          ( GET | HEAD | POST | PUT | DELETE | ALL );
+        *1[ redirect              URI; ]
+        *1[ root                  ABSOLUTE_PATH; ]
+        *1[ index                 FILE_NAME.html; ] 
+        *1[ autoindex             ( on | off ); ]
+        *1[ cgi_pass              CGI_FILE_NAME; ]
+        *1[ saved_path            PATH; ]
+        *1[ cgi_path_info         ( FULL_PATH_CGI); ]    
+        *1[ client_max_body_size  DIGIT[ K | M ]; ]
     }
 }
 ```
