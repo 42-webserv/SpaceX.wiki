@@ -1,4 +1,4 @@
-## Directory List Example
+# Directory List Example
 * Directory Listing.html
 ```
 <html>
@@ -42,9 +42,7 @@
 
 ---
 
-## File Upload Example
-* File Upload.html
-* 1 
+# File Upload Example
 ```
 <html>
   <body>
@@ -57,7 +55,6 @@
   </body>
 </html>
 ```
-* 2
 ```
 <html>
   <body>
@@ -69,7 +66,39 @@
 </html>
 ```
 
+## python upload cgi
+```
+#!/usr/bin/python
+import cgi, os
+import cgitb; cgitb.enable()
+form = cgi.FieldStorage()
+# Get filename here.
+fileitem = form['filename']
+# Test if the file was uploaded
+if fileitem.filename:
+   # strip leading path from file name to avoid
+   # directory traversal attacks
+   fn = os.path.basename(fileitem.filename)
+   open('/tmp/' + fn, 'wb').write(fileitem.file.read())
+   message = 'The file "' + fn + '" was uploaded successfully'
+ 
+else:
+   message = 'No file was uploaded'
+ 
+print """\
+Content-Type: text/html\n
+<html>
+<body>
+   <p>%s</p>
+</body>
+</html>
+""" % (message,)
+```
 ---
+<br>
+
+
+# Add CGI
 
 * Here is a simple CGI program written in Python 3 along with the HTML that handles a simple addition problem.
 
