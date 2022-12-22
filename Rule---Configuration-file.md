@@ -12,13 +12,18 @@ server {
     
     location /URI {
         accepted_methods          ( GET | HEAD | POST | PUT | DELETE | ALL );
+
         *1[ redirect              URI; ]
+
         *1[ root                  ABSOLUTE_PATH; ]
         *1[ index                 FILE_NAME.html; ] 
         *1[ autoindex             ( on | off ); ]
+
+        *1[ saved_path            PATH;
+
+        *1[ cgi_path_info         FULL_PATH_CGI_EXEC_PROGRAM; ]    
         *1[ cgi_pass              CGI_FILE_NAME; ]
-        *1[ saved_path            PATH; ]
-        *1[ cgi_path_info         ( FULL_PATH_CGI); ]    
+
         *1[ client_max_body_size  DIGIT[ K | M ]; ]
     }
 }
