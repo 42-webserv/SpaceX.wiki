@@ -8,7 +8,6 @@ server {
     listen                   [ IP: ]PORT [ default_server ];
     *1[ root                 PATH; ]
     *1[ server_name          NAME; ]
-    *1[ client_max_body_size DIGIT[ K | M ]; ]
     * [ error_page           [ (*DIGIT)(SP) ]   ABSOLUTE_PATH/FILE_NAME.html; ]
     
     location /URI {
@@ -20,7 +19,7 @@ server {
         *1[ cgi_pass         CGI_FILE_NAME; ]
         *1[ saved_path        PATH; ]
         *1[ cgi_path_info    ( FULL_PATH_CGI); ]    
-
+        *1[ client_max_body_size DIGIT[ K | M ]; ]
     }
 }
 ```
