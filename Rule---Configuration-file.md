@@ -24,7 +24,7 @@ server {
 
     location .CGI_EXTENSION {
         accepted_methods          ( GET | HEAD | POST | PUT | DELETE | ALL );
-        cgi_path_info             FULL_PATH_CGI_EXEC_PROGRAM;
+        *1[ cgi_path_info         FULL_PATH_CGI_EXEC_PROGRAM; ]
         *1[ saved_path            PATH; ]
     }
 
