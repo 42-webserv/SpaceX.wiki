@@ -12,3 +12,5 @@
 [CGI - rfc 3875](https://www.rfc-editor.org/rfc/rfc3875)
 
 [List of HTTP header fields](https://www.wikiwand.com/en/HTTP_headers)
+
+[Common Gateway Interface](https://www.wikiwand.com/en/Common_Gateway_Interface)
