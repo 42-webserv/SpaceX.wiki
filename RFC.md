@@ -11,4 +11,4 @@
 
 [CGI - rfc 3875](https://www.rfc-editor.org/rfc/rfc3875)
 
-[Header](https://www.wikiwand.com/en/HTTP_headers)
+[List of HTTP header fields](https://www.wikiwand.com/en/HTTP_headers)
