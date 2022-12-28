@@ -1,7 +1,12 @@
 [RFC 5234](https://www.rfc-editor.org/rfc/rfc5234.txt)
-<img width="855" alt="image" src="https://user-images.githubusercontent.com/71107230/209802202-f969a0a0-9570-4eb9-b9be-867cf957aed3.png">
 
-## Basic
+## URI
+          userinfo       host      port
+          ┌──┴───┐ ┌──────┴──────┐ ┌┴┐
+  https://john.doe@www.example.com:123/forum/questions/?tag=networking&order=newest#top
+  └─┬─┘   └───────────┬──────────────┘└───────┬───────┘ └───────────┬─────────────┘ └┬┘
+  scheme          authority                  path                 query           fragment
+
   scheme         = ALPHA *( ALPHA / DIGIT / "+" / "-" / "." )
   authority      = [ userinfo "@" ] host [ ":" port ]
   userinfo       = *( unreserved / pct-encoded / sub-delims / ":" )
@@ -17,6 +22,7 @@
   reg-name       = *( unreserved / pct-encoded / sub-delims )
 
 
+## Basic
 
   field-line     = field-name ":" OWS field-value OWS
   field-name     = token
