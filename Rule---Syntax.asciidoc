@@ -1,6 +1,22 @@
 [RFC 5234](https://www.rfc-editor.org/rfc/rfc5234.txt)
+<img width="855" alt="image" src="https://user-images.githubusercontent.com/71107230/209802202-f969a0a0-9570-4eb9-b9be-867cf957aed3.png">
 
 ## Basic
+  scheme         = ALPHA *( ALPHA / DIGIT / "+" / "-" / "." )
+  authority      = [ userinfo "@" ] host [ ":" port ]
+  userinfo       = *( unreserved / pct-encoded / sub-delims / ":" )
+  host           = IP-literal / IPv4address / reg-name
+  IP-literal     = "[" ( IPv6address / IPvFuture  ) "]"
+  IPvFuture.     = "v" 1*HEXDIG "." 1*( unreserved / sub-delims / ":" )
+  IPv4address.   = dec-octet "." dec-octet "." dec-octet "." dec-octet
+  dec-octet      = DIGIT                 ; 0-9
+                  / %x31-39 DIGIT         ; 10-99
+                  / "1" 2DIGIT            ; 100-199
+                  / "2" %x30-34 DIGIT     ; 200-249
+                  / "25" %x30-35          ; 250-255
+  reg-name       = *( unreserved / pct-encoded / sub-delims )
+
+
 
   field-line     = field-name ":" OWS field-value OWS
   field-name     = token
