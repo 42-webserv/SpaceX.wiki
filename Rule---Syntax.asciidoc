@@ -117,13 +117,14 @@
 # CGI Response
 
   generic-response         = 1*header-field NL [ response-body ]
+
   CGI-Response             = document-response | local-redir-response
                            | client-redir-response | client-redirdoc-response
+
   document-response        = Content-Type [ Status ] *other-field NL
                              response-body
   local-redir-response     = local-Location NL
   client-redir-response    = client-Location *extension-field NL
-
   client-redirdoc-response = client-Location Status Content-Type *other-field N
                              response-body
 
