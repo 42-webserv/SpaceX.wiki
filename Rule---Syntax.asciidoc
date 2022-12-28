@@ -114,7 +114,20 @@
 
 ---
 
-# CGI
+# CGI Response
+
+  generic-response         = 1*header-field NL [ response-body ]
+  CGI-Response             = document-response | local-redir-response
+                           | client-redir-response | client-redirdoc-response
+  document-response        = Content-Type [ Status ] *other-field NL
+                             response-body
+  local-redir-response     = local-Location NL
+  client-redir-response    = client-Location *extension-field NL
+
+  client-redirdoc-response = client-Location Status Content-Type *other-field N
+                             response-body
+
+# CGI BNF
 
   header-field    = CGI-field | other-field
   CGI-field       = Content-Type | Location | Status
@@ -126,7 +139,7 @@
   field-value     = *( field-content | LWSP )
   field-content   = *( token | separator | quoted-string )
 
-  Content-Type = "Content-Type:" media-type NL
+  Content-Type    = "Content-Type:" media-type NL
 
   Location        = local-Location | client-Location
   client-Location = "Location:" fragment-URI NL
@@ -140,9 +153,9 @@
   pchar           = unreserved | escaped | extra
   extra           = ":" | "@" | "&" | "=" | "+" | "$" | ","
 
-  Status         = "Status:" status-code SP reason-phrase NL
-  status-code    = "200" | "302" | "400" | "501" | extension-code
-  extension-code = 3digit
-  reason-phrase  = *TEXT
+  Status          = "Status:" status-code SP reason-phrase NL
+  status-code     = "200" | "302" | "400" | "501" | extension-code
+  extension-code  = 3digit
+  reason-phrase   = *TEXT
 
-  response-body = *OCTET
+  response-body   = *OCTET
