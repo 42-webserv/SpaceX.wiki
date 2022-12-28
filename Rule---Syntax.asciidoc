@@ -111,3 +111,38 @@
   chunk-ext-val  = token / quoted-string
 
   trailer-section= *( field-line CRLF )
+
+---
+
+# CGI
+
+  header-field    = CGI-field | other-field
+  CGI-field       = Content-Type | Location | Status
+  other-field     = protocol-field | extension-field
+  protocol-field  = generic-field
+  extension-field = generic-field
+  generic-field   = field-name ":" [ field-value ] NL
+  field-name      = token
+  field-value     = *( field-content | LWSP )
+  field-content   = *( token | separator | quoted-string )
+
+  Content-Type = "Content-Type:" media-type NL
+
+  Location        = local-Location | client-Location
+  client-Location = "Location:" fragment-URI NL
+  local-Location  = "Location:" local-pathquery NL
+  fragment-URI    = absoluteURI [ "#" fragment ]
+  fragment        = *uric
+  local-pathquery = abs-path [ "?" query-string ]
+  abs-path        = "/" path-segments
+  path-segments   = segment *( "/" segment )
+  segment         = *pchar
+  pchar           = unreserved | escaped | extra
+  extra           = ":" | "@" | "&" | "=" | "+" | "$" | ","
+
+  Status         = "Status:" status-code SP reason-phrase NL
+  status-code    = "200" | "302" | "400" | "501" | extension-code
+  extension-code = 3digit
+  reason-phrase  = *TEXT
+
+  response-body = *OCTET
