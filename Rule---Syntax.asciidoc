@@ -125,7 +125,7 @@
                              response-body
   local-redir-response     = local-Location NL
   client-redir-response    = client-Location *extension-field NL
-  client-redirdoc-response = client-Location Status Content-Type *other-field N
+  client-redirdoc-response = client-Location Status Content-Type *other-field NL
                              response-body
 
 # CGI BNF
