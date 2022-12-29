@@ -147,6 +147,35 @@ except:
 print('<output>{0} + {1} = {2}</output>'.format(num1, num2, num1 + num2))
 ```
 This Python 3 CGI program gets the inputs from the HTML and adds the two numbers together.
+
+```
+#!/usr/bin/perl
+
+use CGI;
+
+# Create a new CGI object
+my $cgi = CGI->new;
+
+# Get the values of the two numbers to add from the query string
+my $num1 = $cgi->param('num1');
+my $num2 = $cgi->param('num2');
+
+# Convert the numbers to integers
+$num1 = int($num1);
+$num2 = int($num2);
+
+# Add the numbers
+my $sum = $num1 + $num2;
+
+# Print the HTML response
+print $cgi->header,
+      $cgi->start_html("Addition Result"),
+      $cgi->h1("Addition Result"),
+      $cgi->p("The sum of $num1 and $num2 is $sum."),
+      $cgi->end_html;
+```
+* path/?num1=5&num2=7
+
 ---
 
 The following [Perl](https://www.wikiwand.com/en/Perl) program shows all the environment variables passed by the Web server:
