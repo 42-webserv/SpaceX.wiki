@@ -141,6 +141,13 @@
   field-content   = *( token | separator | quoted-string )
 
   Content-Type    = "Content-Type:" media-type NL
+      CONTENT_TYPE = "" | media-type
+      media-type   = type "/" subtype *( ";" parameter )
+      type         = token
+      subtype      = token
+      parameter    = attribute "=" value
+      attribute    = token
+      value        = token | quoted-string
 
   Location        = local-Location | client-Location
   client-Location = "Location:" fragment-URI NL
