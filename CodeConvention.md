@@ -2,6 +2,12 @@
 
 * 클래스 이름의 첫번째는 대문자
 > The first letter of the class name is a capital letter (uppercase)
+```
+typedef Class SomeClass {
+   ...
+   ...
+} some_class_t;
+```
 
 
 # 함수 Functions
