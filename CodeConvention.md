@@ -74,3 +74,15 @@ class Parser {
         int _number;
 }
 ```
+
+* 지역변수는 값 or 포인터 선언
+> Declare location variables with value or pointer.
+ex)
+
+```
+int
+some_function(int const& input){
+   int  a = 0;
+   int* b = input;
+}
+```
