@@ -44,12 +44,16 @@ class Parser {
 * static 함수들은 이름없는 namespace로 관리
 > The static function uses an unnamed namespace
 
+* static 함수들은 마지막에 __표기
+>  Use __ at the end of the member variable
+
+
 ```
 namespace {
- void 
- get_next_CRLF(char * str){
-  ...
- }
+  void 
+  get_next_crlf__(char * str){
+    ...
+  }
 }
 
 ```
