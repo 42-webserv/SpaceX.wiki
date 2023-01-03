@@ -13,12 +13,29 @@ typedef Class SomeClass {
 # 함수 Functions
 
 
+* 함수는 기본적으로 snake_case 사용
+> The function uses a snake_case.
+
+
 * 리턴타입 \n 함수명(전달인자)
 > format {return type} (newline) function_name(arguemtns) {}
 ```
 int
 main(void){
 /* main_content */
+}
+```
+
+* 멤버함수는 마지막에 _ 표기
+> Use _ at the end of the member variable
+ex)
+
+```
+class Parser {
+    private:
+        int _number;
+
+        int get_number_(void);
 }
 ```
 
@@ -53,22 +70,3 @@ class Parser {
         int _number;
 }
 ```
-
-
-# 함수 Function
-* 함수는 기본적으로 snake_case 사용
-> The function uses a snake_case.
-
-* 멤버함수는 마지막에 _ 표기
-> Use _ at the end of the member variable
-ex)
-
-```
-class Parser {
-    private:
-        int _number;
-
-        int get_number_(void);
-}
-```
-
