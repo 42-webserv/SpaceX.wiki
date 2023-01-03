@@ -83,6 +83,6 @@ ex)
 int
 some_function(int const& input){
    int  a = 0;
-   int* b = input;
+   int* b = &input;
 }
 ```
