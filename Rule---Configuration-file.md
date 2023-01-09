@@ -19,7 +19,7 @@ server {
         *1[ saved_path            PATH;
         *1[ cgi_path_info         FULL_PATH_CGI_EXEC_PROGRAM; ]    
         *1[ cgi_pass              CGI_FILE_NAME; ]
-        *1[ client_max_body_size  DIGIT[ K | M ]; ]
+        *1[ max_body_size  DIGIT[ K | M ]; ]
     }
 
     location .CGI_EXTENSION {
@@ -47,7 +47,7 @@ server {
         root             /www/;
         index            index.html;
         autoindex        on;
-        client_max_body_size 200M;
+        max_body_size 200M;
     }
 
     location /upload {
@@ -67,7 +67,6 @@ server {
     listen               127.0.0.1:8080;
     server_name          spaceX_another_server;
     error_page           /www/error.html;
-    client_max_body_size 200M;
     
     location /test/cgi_folder/some_pos {
         accepted_methods PUT POST;
@@ -114,7 +113,7 @@ server {
 
 * Limit client body size.
 
-`client_max_body_size DIGIT( K | M );`
+`max_body_size DIGIT( K | M );`
 
 <br>
 
