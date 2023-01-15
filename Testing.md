@@ -5,3 +5,7 @@
 * Tester + siege -b
 
 * config 에서 안터지는지
+
+* 좀비프로세스 확인
+
+* Request 한번에 여러개 보내기
