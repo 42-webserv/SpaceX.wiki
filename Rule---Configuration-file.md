@@ -17,7 +17,6 @@ server {
         *1[ index                 (PATH)FILE_NAME.html; ] 
         *1[ autoindex             ( on | off ); ]
         *1[ saved_path            PATH;
-        *1[ cgi_path_info         FULL_PATH_CGI_EXEC_PROGRAM; ]    
         *1[ cgi_pass              CGI_FILE_NAME; ]
         *1[ max_body_size  DIGIT[ K | M ]; ]
     }
@@ -68,10 +67,9 @@ server {
     server_name          spaceX_another_server;
     error_page           /www/error.html;
     
-    location /test/cgi_folder/some_pos {
+    location .py {
         accepted_methods PUT POST;
-        cgi_pass         some.py;
-        cgi_path_info    /www/cgi/;
+        cgi_path_info    /usr/bin/python3;
     }
 }
 
