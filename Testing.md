@@ -4,8 +4,12 @@
 
 * Tester + siege -b
 
+* Tester 여러개
+
 * config 에서 안터지는지
 
 * 좀비프로세스 확인
 
 * Request 한번에 여러개 보내기
+
+* 지원하지 않는 method
