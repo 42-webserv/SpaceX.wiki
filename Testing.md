@@ -16,4 +16,4 @@
 
 * 파일 index.html siege 테스트 도중 갈아끼워보기
 
-* body length와 일치하지 않게 보냈을때
+* body length와 content-length 일치하지 않게 보냈을때
