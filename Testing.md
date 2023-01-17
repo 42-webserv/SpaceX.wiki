@@ -16,4 +16,5 @@
 
 * 파일 index.html siege 테스트 도중 갈아끼워보기
 
+* Tester 도중에 꺼보기
 * body length와 content-length 일치하지 않게 보냈을때
