@@ -18,3 +18,4 @@
 
 * Tester 도중에 꺼보기
 * body length와 content-length 일치하지 않게 보냈을때
+* POST, PUT으로 서버에서 지원하는 cgi 확장자로된 파일 만들지 않기(CGI 인젝션) -> matched 되는 cgi 파일이 없으면 default cgi 실행
