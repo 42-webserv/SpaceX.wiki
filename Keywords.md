@@ -1,4 +1,4 @@
-# I/O MultiFlex
+# I/O Multiplex
 https://en.wikipedia.org/wiki/Multiplexing
 
 https://blog.naver.com/n_cloudplatform/222189669084
